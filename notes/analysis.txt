@@ -1,0 +1,5 @@
+Dept    Total_students_count
+CSE             5
+EE              5
+CE              5
+Maths           5
