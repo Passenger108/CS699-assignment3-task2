@@ -1,0 +1,4 @@
+Status: Process 'bash' IS running.
+PID: 1174
+CPU Usage: 0.0%
+Memory Usage: 0.0%
